@@ -1,0 +1,13 @@
+mineral,group,formula_simple,diagnostic_nm,strength,notes,source_library,source_id
+Monazite,LREE phosphate,(Ce La Nd Th)PO4,"580;740;800",sharp,Nd3+ f-f transitions; best LREE indicator,USGS splib07a,monazite_PYR-1
+Allanite,LREE epidote,Ca(REE Al Fe)3(SiO4)3(OH),"580;740;800",sharp,Nd3+ visible features; common accessory,USGS splib07a,allanite_HS285
+Bastnasite,LREE fluoride-carbonate,(Ce La)CO3F,"580;740;800",sharp,major REE ore mineral,USGS splib07a,bastnasite_HS340
+Xenotime,HREE phosphate,YPO4,,,no diagnostic VNIR-SWIR features; infer from host context,RELAB,
+Spodumene,Li pyroxene,LiAl(SiO3)2,"2200",weak,Li proxy via Al-OH; weak feature,USGS splib07a,spodumene_HS415
+Lepidolite,Li mica,K(Li Al)3(Si Al)4O10(F OH)2,"2190;2200",strong,best Li proxy in pegmatites,USGS splib07a,lepidolite_HS232
+Muscovite,mica,KAl2(AlSi3O10)(OH)2,"2200",strong,pegmatite indicator; also alteration product,USGS splib07a,muscovite_GDS113
+Tourmaline,borosilicate,(Na Ca)(Mg Fe Al)3Al6(BO3)3Si6O18(OH)4,"1400;2230",moderate,pegmatite indicator,USGS splib07a,tourmaline_HS107
+K-feldspar,feldspar,KAlSi3O8,,,host rock background,USGS splib07a,kfeldspar_HS324
+Biotite,mica,K(Mg Fe)3AlSi3O10(F OH)2,"2240;2260",moderate,Fe-Mg-OH features; background phase,USGS splib07a,biotite_HS28
+Chlorite,phyllosilicate,(Mg Fe)5Al(Si3Al)O10(OH)8,"2260;2350",strong,propylitic alteration indicator,USGS splib07a,chlorite_GDS156
+Sericite,fine muscovite,KAl2(AlSi3O10)(OH)2,"2200",strong,hydrothermal alteration,USGS splib07a,sericite_GDS118
